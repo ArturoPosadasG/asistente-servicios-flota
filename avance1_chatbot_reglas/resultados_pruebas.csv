@@ -1,0 +1,22 @@
+conversacion,mensaje,esperada,detectada,correcto
+C01 Saludo y cliente,"Hola, buenos días",saludo,saludo,True
+C01 Saludo y cliente,¿Cuántos servicios tuvo el cliente 101 en julio?,servicios_cliente,servicios_cliente,True
+C01 Saludo y cliente,Gracias,despedida,despedida,True
+C02 Dato faltante,Quiero saber los servicios del cliente,servicios_cliente,servicios_cliente,True
+C02 Dato faltante,cliente 338,servicios_cliente,servicios_cliente,True
+C03 División por mes,¿Cuántos servicios hizo la división D en agosto?,servicios_division,servicios_division,True
+C03 División por mes,¿Y la división A en septiembre?,servicios_division,servicios_division,True
+C04 Operadores,¿Cuántos operadores trabajaron el 15/08/2026?,operadores_dia,operadores_dia,True
+C04 Operadores,¿Cuántos choferes hubo el 15/08/2026 en la división B?,operadores_dia,servicios_division,False
+C05 Unidad,¿Qué tipo de unidad es la U-0153?,info_unidad,info_unidad,True
+C05 Unidad,¿La unidad U-0016 tiene aire acondicionado?,info_unidad,info_unidad,True
+C06 Flota,¿Cuántas unidades tiene la división C?,flota_division,flota_division,True
+C06 Flota,¿Cuántos camiones tiene la división J?,flota_division,flota_division,True
+C07 Datos que no existen,Servicios del cliente 9999,servicios_cliente,servicios_cliente,True
+C07 Datos que no existen,Información de la unidad U-9999,info_unidad,info_unidad,True
+C08 Fecha fuera del periodo,¿Cuántos operadores trabajaron el 25/12/2026?,operadores_dia,operadores_dia,True
+C09 Fuera del alcance,¿Cuál es la temperatura en Monterrey?,fallback,fallback,True
+C09 Fuera del alcance,¿Cuánto le cobramos al cliente 101?,fallback,servicios_cliente,False
+C10 Frases distintas,Dame los viajes que hicimos para el cliente 179,servicios_cliente,servicios_cliente,True
+C10 Frases distintas,unidades asignadas a la division E,flota_division,flota_division,True
+C10 Frases distintas,hasta luego,despedida,despedida,True

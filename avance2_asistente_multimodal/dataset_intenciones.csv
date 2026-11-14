@@ -1,0 +1,326 @@
+﻿frase,intencion,fuente
+hola,saludo,propuesta
+buenos dias,saludo,propuesta
+buenas tardes,saludo,propuesta
+buenas noches,saludo,propuesta
+que tal,saludo,propuesta
+hola buen dia,saludo,propuesta
+hey,saludo,propuesta
+hola necesito ayuda,saludo,propuesta
+"buen dia, me ayudas?",saludo,propuesta
+que onda,saludo,propuesta
+"hola, tengo una consulta",saludo,propuesta
+saludos,saludo,propuesta
+buenas,saludo,propuesta
+hola asistente,saludo,propuesta
+hola que tal como estas,saludo,propuesta
+"buenos dias, necesito un dato",saludo,propuesta
+oye hola,saludo,propuesta
+"hola, me puedes apoyar?",saludo,propuesta
+"qué tal, buen día",saludo,propuesta
+"hola, ocupo información",saludo,propuesta
+"buenas, una pregunta",saludo,propuesta
+"hola, me ayudas con un dato?",saludo,propuesta
+buenos días asistente,saludo,propuesta
+hola de nuevo,saludo,propuesta
+qué hubo,saludo,propuesta
+gracias,despedida,propuesta
+muchas gracias,despedida,propuesta
+hasta luego,despedida,propuesta
+adios,despedida,propuesta
+nos vemos,despedida,propuesta
+eso es todo,despedida,propuesta
+"gracias, es todo",despedida,propuesta
+bye,despedida,propuesta
+ok gracias,despedida,propuesta
+"perfecto, gracias",despedida,propuesta
+"listo, gracias por la ayuda",despedida,propuesta
+hasta mañana,despedida,propuesta
+"me retiro, gracias",despedida,propuesta
+sale gracias,despedida,propuesta
+gracias por la info,despedida,propuesta
+"excelente, gracias",despedida,propuesta
+muy amable,despedida,propuesta
+"ya quedó, gracias",despedida,propuesta
+nos vemos luego,despedida,propuesta
+chao,despedida,propuesta
+eso era todo,despedida,propuesta
+"gracias, ya tengo lo que necesitaba",despedida,propuesta
+"adiós, buen día",despedida,propuesta
+"va, gracias",despedida,propuesta
+"de acuerdo, hasta luego",despedida,propuesta
+cuantos servicios le dimos al cliente 101 en septiembre?,servicios_cliente,real
+cuántos servicios tuvo el cliente 101,servicios_cliente,propuesta
+servicios del cliente 338,servicios_cliente,propuesta
+cuantos viajes le hicimos al cliente 168,servicios_cliente,propuesta
+me pasas los servicios del cliente 60 de agosto,servicios_cliente,propuesta
+cuantos servicios realizamos para el cliente 120 en julio,servicios_cliente,propuesta
+con que unidades atendimos al cliente 179,servicios_cliente,propuesta
+que tipo de unidades usa el cliente 101,servicios_cliente,propuesta
+total de servicios del cliente 338 en junio,servicios_cliente,propuesta
+cliente 168 cuantos viajes lleva,servicios_cliente,propuesta
+cuantos servicios lleva el cliente 60,servicios_cliente,propuesta
+dame los servicios del cliente 120,servicios_cliente,propuesta
+cuantos viajes tuvo el cliente 179 en mayo,servicios_cliente,propuesta
+cuántas veces atendimos al cliente 101,servicios_cliente,propuesta
+servicios realizados al cliente 338 en abril,servicios_cliente,propuesta
+cuantos traslados le dimos al cliente 168,servicios_cliente,propuesta
+necesito los servicios del cliente 60,servicios_cliente,propuesta
+cuántos servicios se le hicieron al cliente 120,servicios_cliente,propuesta
+el cliente 179 cuántos servicios tuvo en agosto,servicios_cliente,propuesta
+volumen de servicios del cliente 101,servicios_cliente,propuesta
+cuantos servicios en sprinter tuvo el cliente 338,servicios_cliente,propuesta
+qué unidades le asignamos al cliente 168,servicios_cliente,propuesta
+cuantos viajes hicimos para el cliente 60 en septiembre,servicios_cliente,propuesta
+servicios por cliente 120,servicios_cliente,propuesta
+cuanto movimiento tuvo el cliente 179,servicios_cliente,propuesta
+cuantos servicios hizo la division D,servicios_division,propuesta
+servicios de la division A en agosto,servicios_division,propuesta
+cuantos viajes realizo la division C,servicios_division,propuesta
+total de servicios de la division B,servicios_division,propuesta
+que tipos de viaje tiene la division E,servicios_division,propuesta
+cuántos servicios sacó la división D en julio,servicios_division,propuesta
+servicios realizados por la division F,servicios_division,propuesta
+cuantos viajes hizo la division G en septiembre,servicios_division,propuesta
+me das los servicios de la div H,servicios_division,propuesta
+cuántos servicios lleva la división J,servicios_division,propuesta
+division A cuantos servicios tuvo en mayo,servicios_division,propuesta
+cuantos redondos hizo la division B,servicios_division,propuesta
+cuántos sencillos tuvo la división C,servicios_division,propuesta
+volumen de servicios de la division D,servicios_division,propuesta
+cuantos servicios atendió la división E en junio,servicios_division,propuesta
+servicios de la division F en abril,servicios_division,propuesta
+cuantos traslados hizo la division G,servicios_division,propuesta
+cuántos viajes tuvo la división H en agosto,servicios_division,propuesta
+dame el total de la division J,servicios_division,propuesta
+cuantos servicios hizo la div A,servicios_division,propuesta
+desglose de viajes de la division B,servicios_division,propuesta
+cuántos servicios realizó la división C en septiembre,servicios_division,propuesta
+servicios totales división D,servicios_division,propuesta
+cuantos viajes sacó la division E,servicios_division,propuesta
+la division F cuantos servicios hizo,servicios_division,propuesta
+cuantos servicios tuvimos el 16 de septiembre?,servicios_fecha,real
+cuantos servicios hubo el 15/08/2026,servicios_fecha,propuesta
+cuántos servicios se hicieron en agosto,servicios_fecha,propuesta
+total de servicios de julio,servicios_fecha,propuesta
+cuantos viajes hubo el 1 de mayo,servicios_fecha,propuesta
+servicios del dia 20/06/2026,servicios_fecha,propuesta
+cuántos servicios hicimos en septiembre,servicios_fecha,propuesta
+cuantos servicios hubo ayer,servicios_fecha,propuesta
+cuántos viajes se realizaron el 10 de abril,servicios_fecha,propuesta
+total de servicios en junio,servicios_fecha,propuesta
+cuantos servicios tuvimos el 3/07/2026,servicios_fecha,propuesta
+servicios realizados el 25 de agosto,servicios_fecha,propuesta
+cuántos traslados hubo en mayo,servicios_fecha,propuesta
+cuantos servicios se dieron el 12 de septiembre,servicios_fecha,propuesta
+numero de servicios en abril,servicios_fecha,propuesta
+cuántos servicios en total tuvimos en julio,servicios_fecha,propuesta
+cuantos viajes se hicieron el 30/09/2026,servicios_fecha,propuesta
+servicios del 8 de junio,servicios_fecha,propuesta
+cuantos servicios hubo el lunes 14 de septiembre,servicios_fecha,propuesta
+total de viajes del mes de agosto,servicios_fecha,propuesta
+cuántos servicios se hicieron el 5 de mayo,servicios_fecha,propuesta
+cuantos servicios hubo en el mes de septiembre,servicios_fecha,propuesta
+servicios totales del 18/07/2026,servicios_fecha,propuesta
+cuantos viajes tuvimos el 22 de abril,servicios_fecha,propuesta
+cuantos servicios se dieron en junio,servicios_fecha,propuesta
+cuantos operadores trabajaron el 15/08/2026,operadores_dia,propuesta
+cuantos choferes hubo el 16 de septiembre,operadores_dia,propuesta
+operadores activos el 10 de julio,operadores_dia,propuesta
+cuántos choferes trabajaron ayer,operadores_dia,propuesta
+numero de operadores el 1 de junio,operadores_dia,propuesta
+cuantos operadores tuvimos en la division D el 20/08/2026,operadores_dia,propuesta
+cuántos choferes salieron el 5 de mayo,operadores_dia,propuesta
+operadores que trabajaron el 12/09/2026,operadores_dia,propuesta
+cuantos conductores hubo el 3 de abril,operadores_dia,propuesta
+cuántos operadores laboraron el 25 de julio,operadores_dia,propuesta
+choferes activos el 18 de agosto,operadores_dia,propuesta
+cuantos operadores hubo el 30/06/2026,operadores_dia,propuesta
+cuántos choferes trabajaron en la division A el 7 de septiembre,operadores_dia,propuesta
+numero de choferes el 14/05/2026,operadores_dia,propuesta
+cuantos operadores salieron a ruta el 22 de abril,operadores_dia,propuesta
+cuántos conductores trabajaron el 9 de junio,operadores_dia,propuesta
+operadores del dia 11/08/2026,operadores_dia,propuesta
+cuantos choferes usamos el 2 de julio,operadores_dia,propuesta
+cuántos operadores estuvieron activos el 28/09/2026,operadores_dia,propuesta
+cuantos operadores ocupamos el 16 de mayo,operadores_dia,propuesta
+plantilla de operadores del 4 de agosto,operadores_dia,propuesta
+cuántos choferes tuvo la division C el 21/07/2026,operadores_dia,propuesta
+cuantos operadores manejaron el 13 de septiembre,operadores_dia,propuesta
+choferes que salieron el 6/06/2026,operadores_dia,propuesta
+cuántos operadores hubo el 19 de abril,operadores_dia,propuesta
+que tipo de unidad es la U-0153,info_unidad,propuesta
+que modelo es la U-0016,info_unidad,propuesta
+la U-0500 tiene aire acondicionado?,info_unidad,propuesta
+informacion de la unidad U-0732,info_unidad,propuesta
+datos de la U-0201,info_unidad,propuesta
+de que division es la U-0153,info_unidad,propuesta
+la unidad U-0016 es sprinter?,info_unidad,propuesta
+qué año es la U-0500,info_unidad,propuesta
+la U-0732 trae clima?,info_unidad,propuesta
+cuantos servicios hizo la U-0201,info_unidad,propuesta
+dame la ficha de la U-0099,info_unidad,propuesta
+que es la U-0350,info_unidad,propuesta
+la U-0410 es camion o sprinter?,info_unidad,propuesta
+modelo y clima de la U-0153,info_unidad,propuesta
+características de la unidad U-0016,info_unidad,propuesta
+a qué división pertenece la U-0500,info_unidad,propuesta
+la U-0732 de que año es,info_unidad,propuesta
+info de la U-0201,info_unidad,propuesta
+qué tipo de vehículo es la U-0099,info_unidad,propuesta
+la unidad U-0350 tiene clima,info_unidad,propuesta
+datos generales de la U-0410,info_unidad,propuesta
+de qué modelo es la unidad U-0153,info_unidad,propuesta
+U-0016 que unidad es,info_unidad,propuesta
+la U-0500 cuántos viajes hizo,info_unidad,propuesta
+detalle de la unidad U-0732,info_unidad,propuesta
+cuantas unidades tiene la division C,flota_division,propuesta
+unidades de la division A,flota_division,propuesta
+flota de la division D,flota_division,propuesta
+cuantos camiones tiene la division J,flota_division,propuesta
+vehiculos asignados a la division E,flota_division,propuesta
+cuántas sprinter tiene la división B,flota_division,propuesta
+cuantas unidades hay en la div F,flota_division,propuesta
+flota asignada a la division G,flota_division,propuesta
+cuántos vehículos tiene la división H,flota_division,propuesta
+unidades que trabajan en la division A,flota_division,propuesta
+cuantas unidades maneja la division B,flota_division,propuesta
+cuántos camiones hay en la división C,flota_division,propuesta
+composición de la flota de la division D,flota_division,propuesta
+cuantas unidades tiene asignadas la div E,flota_division,propuesta
+qué unidades tiene la división F,flota_division,propuesta
+cuantas sprinters hay en la division G,flota_division,propuesta
+cuántas unidades trabajan en la división H,flota_division,propuesta
+tamaño de la flota de la division J,flota_division,propuesta
+cuantos autobuses tiene la division A,flota_division,propuesta
+unidades por tipo de la division B,flota_division,propuesta
+cuantos vehiculos opera la division C,flota_division,propuesta
+cuántas unidades usa la división D,flota_division,propuesta
+flota de la div E,flota_division,propuesta
+cuantas unidades tiene la division F asignadas,flota_division,propuesta
+cuántas unidades opera la división G,flota_division,propuesta
+cuantas unidades de modelos mayor a 2020 tenemos?,flota_atributos,real
+cuantas unidades sin clima tenemos trabajando?,flota_atributos,real
+cuantos autobuses tenemos?,flota_atributos,real
+cuántas sprinter tenemos,flota_atributos,propuesta
+cuantos camiones hay en la flota,flota_atributos,propuesta
+cuántas unidades tienen aire acondicionado,flota_atributos,propuesta
+cuantas unidades son modelo 2015 o anterior,flota_atributos,propuesta
+cuántas unidades con clima tenemos,flota_atributos,propuesta
+cuantas unidades nuevas tenemos,flota_atributos,propuesta
+cuantas unidades son del 2025,flota_atributos,propuesta
+cuántos camiones sin aire tenemos,flota_atributos,propuesta
+cuantas unidades viejas hay en la flota,flota_atributos,propuesta
+cuántas unidades tenemos en total,flota_atributos,propuesta
+cuantas unidades son menores a 2018,flota_atributos,propuesta
+cuántas sprinters con clima tenemos,flota_atributos,propuesta
+cuantos vehiculos de modelo reciente hay,flota_atributos,propuesta
+cuántas unidades tienen más de 10 años,flota_atributos,propuesta
+cuantos autobuses con aire tenemos,flota_atributos,propuesta
+cuantas unidades de 2020 en adelante hay,flota_atributos,propuesta
+cuántas unidades no tienen clima,flota_atributos,propuesta
+tamaño total de la flota,flota_atributos,propuesta
+cuantos camiones modelo 2024 tenemos,flota_atributos,propuesta
+cuántas unidades son anteriores a 2010,flota_atributos,propuesta
+cuantas unidades tienen aire,flota_atributos,propuesta
+composición de la flota por tipo,flota_atributos,propuesta
+cual es la division que tiene mas servicios?,ranking,real
+cual es la division que tiene mas unidades?,ranking,real
+cual es el dia de la semana con mas servicios?,ranking,real
+que cliente tiene mas servicios,ranking,propuesta
+cuál es la división con menos servicios,ranking,propuesta
+cual fue el mes con mas servicios,ranking,propuesta
+qué día de la semana tiene menos viajes,ranking,propuesta
+top 5 clientes con más servicios,ranking,propuesta
+cual es el cliente mas grande,ranking,propuesta
+qué división trabaja más,ranking,propuesta
+cual es la division mas chica,ranking,propuesta
+cuál fue el día con más servicios,ranking,propuesta
+ranking de divisiones por servicios,ranking,propuesta
+que mes tuvo menos servicios,ranking,propuesta
+cual es la division con mas sprinters,ranking,propuesta
+qué cliente usa más sprinter,ranking,propuesta
+cuales son los clientes principales,ranking,propuesta
+cual division tiene mas camiones,ranking,propuesta
+que dia se trabaja mas,ranking,propuesta
+cuál es el cliente con menos servicios,ranking,propuesta
+cuál división tiene más operadores,ranking,propuesta
+en qué mes hubo más viajes,ranking,propuesta
+qué día de la semana es el más pesado,ranking,propuesta
+los 3 clientes con más viajes,ranking,propuesta
+qué división tiene la flota más grande,ranking,propuesta
+que unidad es esta?,analizar_imagen,propuesta
+que tipo de vehiculo es este,analizar_imagen,propuesta
+revisa esta foto,analizar_imagen,propuesta
+identifica la unidad de la imagen,analizar_imagen,propuesta
+"te mando una foto, que es?",analizar_imagen,propuesta
+que tipo de unidad aparece en la foto,analizar_imagen,propuesta
+analiza esta imagen,analizar_imagen,propuesta
+es una sprinter o un camion?,analizar_imagen,propuesta
+checa esta foto por favor,analizar_imagen,propuesta
+que vehiculo ves en la imagen,analizar_imagen,propuesta
+clasifica esta unidad,analizar_imagen,propuesta
+mira esta foto y dime que unidad es,analizar_imagen,propuesta
+esta unidad es de la flota?,analizar_imagen,propuesta
+que es lo que hay en esta foto,analizar_imagen,propuesta
+te comparto una imagen de una unidad,analizar_imagen,propuesta
+puedes reconocer este vehiculo,analizar_imagen,propuesta
+dime que tipo de camion es este,analizar_imagen,propuesta
+"subi una foto, que unidad es",analizar_imagen,propuesta
+es un autobus o una sprinter,analizar_imagen,propuesta
+reconoce la unidad de esta imagen,analizar_imagen,propuesta
+que tipo de transporte es este,analizar_imagen,propuesta
+identifica este vehiculo,analizar_imagen,propuesta
+"foto de una unidad, que es?",analizar_imagen,propuesta
+esta imagen es de un camion de personal?,analizar_imagen,propuesta
+adjunto foto de la unidad,analizar_imagen,propuesta
+cuanto le cobramos al cliente 101?,fuera_alcance,propuesta
+cual es la temperatura en monterrey?,fuera_alcance,propuesta
+cuanto cuesta un servicio,fuera_alcance,propuesta
+cuanto diesel gastamos en agosto,fuera_alcance,propuesta
+cual es el rendimiento de la U-0153,fuera_alcance,propuesta
+cuantos kilometros recorrio la division D,fuera_alcance,propuesta
+que ruta tiene el cliente 338,fuera_alcance,propuesta
+a que hora pasa la unidad por la planta,fuera_alcance,propuesta
+cuanto gana un operador,fuera_alcance,propuesta
+cual es el precio por viaje,fuera_alcance,propuesta
+como esta el trafico hoy,fuera_alcance,propuesta
+cuanto facturamos en julio,fuera_alcance,propuesta
+donde esta la unidad U-0016 ahorita,fuera_alcance,propuesta
+cual es el telefono del cliente 120,fuera_alcance,propuesta
+quien es el supervisor de la division A,fuera_alcance,propuesta
+cuanto cuesta el mantenimiento de una sprinter,fuera_alcance,propuesta
+cuantos accidentes hubo en septiembre,fuera_alcance,propuesta
+como se llama el chofer de la U-0500,fuera_alcance,propuesta
+cual es la tarifa del cliente 168,fuera_alcance,propuesta
+cuantos litros de combustible cargamos ayer,fuera_alcance,propuesta
+recomiendame una pelicula,fuera_alcance,propuesta
+que hora es,fuera_alcance,propuesta
+cuanto mide un autobus,fuera_alcance,propuesta
+quien gano el partido,fuera_alcance,propuesta
+cuantas multas tuvimos en agosto,fuera_alcance,propuesta
+cuanto cuesta el viaje al cliente 338,fuera_alcance,propuesta
+cual es la tarifa por kilometro,fuera_alcance,propuesta
+cuanto pagamos de diesel en julio,fuera_alcance,propuesta
+cuantos litros de diesel uso la division C,fuera_alcance,propuesta
+costo de mantenimiento de la U-0016,fuera_alcance,propuesta
+precio de un viaje redondo,fuera_alcance,propuesta
+cuanto se le factura al cliente 60,fuera_alcance,propuesta
+cual es el rendimiento de combustible de la flota,fuera_alcance,propuesta
+cuantos kilometros hizo la U-0500,fuera_alcance,propuesta
+por donde va la ruta del cliente 120,fuera_alcance,propuesta
+ubicacion actual de la unidad U-0732,fuera_alcance,propuesta
+a que hora llega el camion a la planta,fuera_alcance,propuesta
+telefono del supervisor de la division B,fuera_alcance,propuesta
+nombre del operador de la U-0201,fuera_alcance,propuesta
+cuanto cuesta una llanta,fuera_alcance,propuesta
+cual es el clima para mañana,fuera_alcance,propuesta
+va a llover hoy,fuera_alcance,propuesta
+cual es el sueldo de un chofer,fuera_alcance,propuesta
+cuantos pasajeros llevo la U-0099,fuera_alcance,propuesta
+cuando le toca servicio a la U-0350,fuera_alcance,propuesta
+cuanto dinero se gasto en refacciones,fuera_alcance,propuesta
+cuanto vale una sprinter nueva,fuera_alcance,propuesta
+que dice el reglamento de transito,fuera_alcance,propuesta
+quien es el gerente de operaciones,fuera_alcance,propuesta
+cual es la cotizacion para un cliente nuevo,fuera_alcance,propuesta
