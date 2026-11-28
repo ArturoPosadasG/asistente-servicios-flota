@@ -1,0 +1,16 @@
+Caso,Endpoint,Esperado,Obtenido,Resultado,Tiempo (ms),¿Pasa?
+Estado del servicio,GET /health,200,200,ok,6,✅
+Pregunta válida,POST /chat,200,200,"El cliente 101 tuvo 838 servicios en julio (713 en camiones, 125 en Sp",45,✅
+Dato faltante,POST /chat,200,200,"¿De qué cliente? Escribe, por ejemplo: cliente 101.",18,✅
+Completa el dato (misma sesión),POST /chat,200,200,"El cliente 338 tuvo 43,348 servicios de abril a septiembre (42,196 en ",47,✅
+Pregunta fuera del alcance,POST /chat,200,200,"Esa información está fuera de mi alcance (por ejemplo, costos, tarifas",19,✅
+Mensaje sin sentido,POST /chat,200,200,No estoy seguro de haber entendido. Puedes preguntarme por servicios d,18,✅
+Foto de Sprinter,POST /predict,200,200,Identifiqué una Sprinter (100% de confianza). La flota de Monterrey ti,2559,✅
+Seguimiento de la foto,POST /chat,200,200,"Hay 85 unidades (Sprinter, con aire acondicionado), el 98.8% de las 86",18,✅
+Foto de camión de personal,POST /predict,200,200,Identifiqué un camión de personal (100% de confianza). La flota de Mon,476,✅
+Mensaje vacío,POST /chat,400,400,Falta el campo 'mensaje' o está vacío,4,✅
+Sin archivo de imagen,POST /predict,400,400,No se recibió ninguna imagen (campo 'file'),4,✅
+Archivo de texto,POST /predict,400,400,"Formato no permitido: usa JPG, JPEG o PNG",4,✅
+Imagen falsa,POST /predict,400,400,El archivo no es una imagen válida,231,✅
+Imagen de más de 5 MB,POST /predict,413,413,La imagen supera el tamaño máximo de 5 MB,24,✅
+Ruta inexistente,GET /otra,404,404,Ruta no encontrada,4,✅
